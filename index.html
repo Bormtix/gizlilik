@@ -29,7 +29,7 @@
 <main>
 <header>
   <h1>Privacy Policy · Gizlilik Politikası<br>Orman Akıntısı (Jungle Rapids)</h1>
-  <p class="tarih">Effective date / Yürürlük tarihi: 18 December 2026 · 18 Aralık 2026</p>
+  <p class="tarih">Effective date / Yürürlük tarihi: 19 December 2026 · 19 Aralık 2026</p>
   <nav><a href="#en">English</a><a href="#tr">Türkçe</a></nav>
 </header>
 
@@ -41,14 +41,27 @@
 <h3>1. Summary</h3>
 <ul>
   <li>The Game has no user accounts and does not ask for your name, e-mail address, phone number, contacts, photos or precise location.</li>
-  <li>Your game progress is stored only on your device.</li>
+  <li>Your game progress is stored only on your device. Only if you appear on the optional community leaderboard, your nickname, best score and country are stored on our leaderboard server (see section 3).</li>
   <li>The Game shows ads through <strong>Google AdMob</strong>. Google may collect certain device data to show and measure ads, as described below.</li>
 </ul>
 
 <h3>2. Information stored on your device</h3>
 <p>The Game saves your progress locally on your device: coins, diamonds, best score, purchased boats, characters, hats and pets, quest progress, settings (sound, music, vibration, graphics quality, language) and simple counters such as the number of runs played. This data is not sent to us. It is deleted when you uninstall the Game or clear its data.</p>
 
-<h3>3. Advertising (Google AdMob)</h3>
+<h3>3. Community leaderboard (TOP 999) and emoji chat</h3>
+<p>The Game has a global leaderboard with an all-time list and a weekly list that restarts every Monday (00:00 UTC). When you finish a run with a new best score (all-time or for the current week), the Game sends the following to our leaderboard server, which runs on <strong>Cloudflare</strong> (Cloudflare Workers and D1):</p>
+<ul>
+  <li>a random player ID created on your device (it is not linked to your advertising ID, Google account or phone);</li>
+  <li>your nickname (a random name such as “Kaptan1234” by default; you can change it, so please do not use your real name);</li>
+  <li>your best score and the length of that run (used to reject impossible scores);</li>
+  <li>a two-letter country code, which Cloudflare derives from your IP address at the moment of the request. We do not store your IP address.</li>
+</ul>
+<p>Your nickname, score and country code are visible to all players in the TOP 999 list. Cloudflare processes requests as our service provider under the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a> and may keep technical logs for security. Leaderboard entries are kept while the leaderboard exists. To have your entry deleted, e-mail us your nickname (section 13); offensive nicknames are blocked or removed.</p>
+<p><strong>Emoji chat:</strong> players can only send combinations of up to three emojis chosen from a fixed set inside the Game, one of the Game's fixed quick phrases, or their own best score (taken from the leaderboard server); typing free text is not possible. Each message is stored with your nickname and random player ID and is visible to all players. Only the latest 200 messages are kept; older ones are deleted automatically.</p>
+
+<h3>4. In-app purchases (Google Play)</h3>
+<p>The Game offers optional purchases with real money (diamond and coin packs, bundles, a starter pack and "Remove ads"). All payments are handled by <strong>Google Play</strong> under Google's terms and privacy policy; we never receive or store your card or payment details. Google Play gives the Game an order confirmation (purchase token and order number), which the Game keeps only on your device to make sure each purchase is delivered once and to restore one-time purchases after reinstalling. We do not send this information to our own servers.</p>
+<h3>5. Advertising (Google AdMob)</h3>
 <p>The Game uses the Google Mobile Ads SDK (Google AdMob) to show rewarded ads (for example “free continue” or “x2 coins”, only when you choose to watch them) and interstitial ads between runs. To deliver, personalize (where allowed) and measure ads, and to prevent fraud, Google may automatically collect:</p>
 <ul>
   <li>the device's advertising ID (Android Advertising ID) and app set ID;</li>
@@ -64,36 +77,36 @@
 </ul>
 <p>Ads in the Game are limited to content suitable for general audiences (maximum ad content rating “PG”).</p>
 
-<h3>4. Consent (EEA, UK and Switzerland)</h3>
+<h3>6. Consent (EEA, UK and Switzerland)</h3>
 <p>If you are in the European Economic Area, the United Kingdom or Switzerland, the Game shows a consent form (Google User Messaging Platform) before ads are requested, where you can accept or refuse personalized ads and the related use of data. You can change your choice at any time in <strong>Settings → Privacy settings</strong> inside the Game.</p>
 
-<h3>5. Your choices</h3>
+<h3>7. Your choices</h3>
 <ul>
   <li>You can reset your advertising ID or opt out of ads personalization in your Android settings (Settings → Google → Ads, or Settings → Privacy → Ads).</li>
   <li>You can delete all game data by uninstalling the Game or clearing its storage in Android settings.</li>
   <li>Watching rewarded ads is always optional.</li>
 </ul>
 
-<h3>6. Permissions</h3>
+<h3>8. Permissions</h3>
 <ul>
-  <li><strong>Internet / network state</strong>: needed to load ads and the consent form.</li>
+  <li><strong>Internet / network state</strong>: needed to load ads, the consent form and the leaderboard.</li>
   <li><strong>Vibration</strong>: used for haptic feedback during play; it can be turned off in the Game's settings.</li>
 </ul>
 <p>The Game does not request access to your camera, microphone, contacts, files or precise location.</p>
 
-<h3>7. Children</h3>
+<h3>9. Children</h3>
 <p>The Game is intended for a general audience aged 13 and over and is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided personal information through the Game, please contact us and we will help remove it.</p>
 
-<h3>8. Data security and retention</h3>
-<p>Game progress stays on your device. Data collected by Google for advertising is kept according to Google's retention policies. We do not sell personal information.</p>
+<h3>10. Data security and retention</h3>
+<p>Game progress stays on your device. Leaderboard entries are sent over encrypted connections (HTTPS). Data collected by Google for advertising is kept according to Google's retention policies. We do not sell personal information.</p>
 
-<h3>9. Your rights</h3>
-<p>Depending on where you live (for example under the GDPR, UK GDPR or Turkey's Personal Data Protection Law No. 6698, KVKK), you may have rights to access, correct, delete or object to the processing of your personal data. Because we do not hold personal data about you on our servers, most requests concern data held by Google; you can manage it at <a href="https://myadcenter.google.com">My Ad Center</a>. You can also contact us with any question.</p>
+<h3>11. Your rights</h3>
+<p>Depending on where you live (for example under the GDPR, UK GDPR or Turkey's Personal Data Protection Law No. 6698, KVKK), you may have rights to access, correct, delete or object to the processing of your personal data. Apart from your leaderboard entry (nickname, score, country), we do not hold personal data about you; most requests concern data held by Google; you can manage it at <a href="https://myadcenter.google.com">My Ad Center</a>. You can also contact us with any question.</p>
 
-<h3>10. Changes to this policy</h3>
-<p>We may update this policy, for example if new features (such as in-app purchases or analytics) are added. The new version will be posted on this page with a new effective date.</p>
+<h3>12. Changes to this policy</h3>
+<p>We may update this policy, for example if new features (such as analytics) are added. The new version will be posted on this page with a new effective date.</p>
 
-<h3>11. Contact</h3>
+<h3>13. Contact</h3>
 <p>If you have questions about this Privacy Policy, contact us at: <a href="mailto:wektorwektor17@gmail.com">wektorwektor17@gmail.com</a></p>
 </section>
 
@@ -105,14 +118,27 @@
 <h3>1. Özet</h3>
 <ul>
   <li>Oyunda kullanıcı hesabı yoktur; adınız, e-posta adresiniz, telefon numaranız, rehberiniz, fotoğraflarınız ya da kesin konumunuz istenmez.</li>
-  <li>Oyun ilerlemeniz yalnızca cihazınızda saklanır.</li>
+  <li>Oyun ilerlemeniz yalnızca cihazınızda saklanır. Yalnızca topluluk sıralamasında yer aldığınızda takma adınız, en iyi skorunuz ve ülkeniz sıralama sunucumuzda saklanır (bkz. bölüm 3).</li>
   <li>Oyun, <strong>Google AdMob</strong> üzerinden reklam gösterir. Google, reklamları göstermek ve ölçmek için aşağıda anlatılan bazı cihaz verilerini toplayabilir.</li>
 </ul>
 
 <h3>2. Cihazınızda saklanan bilgiler</h3>
 <p>Oyun ilerlemenizi cihazınıza kaydeder: coin, elmas, en iyi skor, satın alınan tekneler, karakterler, şapkalar ve evcil hayvanlar, görev ilerlemesi, ayarlar (ses, müzik, titreşim, grafik kalitesi, dil) ve oynanan koşu sayısı gibi basit sayaçlar. Bu veriler bize gönderilmez. Oyunu kaldırdığınızda ya da verilerini sildiğinizde silinir.</p>
 
-<h3>3. Reklamlar (Google AdMob)</h3>
+<h3>3. Topluluk sıralaması (TOP 999) ve emoji sohbeti</h3>
+<p>Oyunda tüm zamanlar listesi ve her pazartesi (00:00 UTC) yeniden başlayan haftalık liste olan dünya çapında bir sıralama vardır. Bir koşuyu yeni bir en iyi skorla (tüm zamanların ya da o haftanın) bitirdiğinizde Oyun, <strong>Cloudflare</strong> (Cloudflare Workers ve D1) üzerinde çalışan sıralama sunucumuza şunları gönderir:</p>
+<ul>
+  <li>cihazınızda oluşturulan rastgele bir oyuncu kimliği (reklam kimliğinize, Google hesabınıza ya da telefonunuza bağlı değildir);</li>
+  <li>takma adınız (varsayılan olarak “Kaptan1234” gibi rastgele bir ad; değiştirebilirsiniz, lütfen gerçek adınızı kullanmayın);</li>
+  <li>en iyi skorunuz ve o koşunun süresi (imkânsız skorları reddetmek için);</li>
+  <li>Cloudflare'in istek anındaki IP adresinizden çıkardığı iki harfli ülke kodu. IP adresinizi saklamayız.</li>
+</ul>
+<p>Takma adınız, skorunuz ve ülke kodunuz TOP 999 listesinde tüm oyunculara görünür. Cloudflare istekleri hizmet sağlayıcımız olarak <a href="https://www.cloudflare.com/tr-tr/privacypolicy/">Cloudflare Gizlilik Politikası</a> kapsamında işler ve güvenlik için teknik kayıtlar tutabilir. Sıralama kayıtları sıralama var olduğu sürece saklanır. Kaydınızın silinmesi için takma adınızı bize e-postayla gönderin (bölüm 13); uygunsuz takma adlar engellenir ya da kaldırılır.</p>
+<p><strong>Emoji sohbeti:</strong> oyuncular yalnızca Oyun içindeki sabit bir emoji setinden seçilen en fazla üç emojiyi, Oyunun sabit hazır ifadelerinden birini ya da sıralama sunucusundaki kendi en iyi skorlarını gönderebilir; serbest yazı yazmak mümkün değildir. Her mesaj takma adınız ve rastgele oyuncu kimliğinizle saklanır ve tüm oyunculara görünür. Yalnızca son 200 mesaj tutulur; daha eskileri otomatik olarak silinir.</p>
+
+<h3>4. Uygulama içi satın almalar (Google Play)</h3>
+<p>Oyun, isteğe bağlı gerçek parayla satın almalar sunar (elmas ve coin paketleri, toplu paketler, başlangıç paketi ve "Reklamları kaldır"). Tüm ödemeler Google'ın koşulları ve gizlilik politikası kapsamında <strong>Google Play</strong> tarafından alınır; kart ya da ödeme bilgilerinizi hiçbir zaman almayız ve saklamayız. Google Play Oyuna bir sipariş onayı (satın alma jetonu ve sipariş numarası) verir; Oyun bunu yalnızca her satın almanın bir kez teslim edilmesi ve yeniden kurulumdan sonra tek seferlik satın almaların geri yüklenmesi için cihazınızda tutar. Bu bilgiyi kendi sunucularımıza göndermeyiz.</p>
+<h3>5. Reklamlar (Google AdMob)</h3>
 <p>Oyun, Google Mobile Ads SDK'sını (Google AdMob) kullanarak ödüllü reklamlar (ör. “ücretsiz devam” ya da “x2 coin”; yalnızca siz izlemeyi seçtiğinizde) ve koşular arasında geçiş reklamları gösterir. Reklamları sunmak, (izin verilen yerlerde) kişiselleştirmek, ölçmek ve dolandırıcılığı önlemek için Google şunları otomatik olarak toplayabilir:</p>
 <ul>
   <li>cihazın reklam kimliği (Android Reklam Kimliği) ve uygulama grubu kimliği;</li>
@@ -128,36 +154,36 @@
 </ul>
 <p>Oyundaki reklamlar genel kitleye uygun içerikle sınırlıdır (en yüksek reklam içerik derecesi “PG”).</p>
 
-<h3>4. İzin (AEA, Birleşik Krallık ve İsviçre)</h3>
+<h3>6. İzin (AEA, Birleşik Krallık ve İsviçre)</h3>
 <p>Avrupa Ekonomik Alanı, Birleşik Krallık ya da İsviçre'deyseniz, Oyun reklam istemeden önce bir izin formu (Google User Messaging Platform) gösterir. Bu formda kişiselleştirilmiş reklamları ve ilgili veri kullanımını kabul edebilir ya da reddedebilirsiniz. Seçiminizi istediğiniz zaman Oyun içinde <strong>Ayarlar → Gizlilik ayarları</strong> bölümünden değiştirebilirsiniz.</p>
 
-<h3>5. Seçenekleriniz</h3>
+<h3>7. Seçenekleriniz</h3>
 <ul>
   <li>Android ayarlarından (Ayarlar → Google → Reklamlar ya da Ayarlar → Gizlilik → Reklamlar) reklam kimliğinizi sıfırlayabilir ya da reklam kişiselleştirmeyi kapatabilirsiniz.</li>
   <li>Oyunu kaldırarak ya da Android ayarlarından depolama alanını temizleyerek tüm oyun verilerini silebilirsiniz.</li>
   <li>Ödüllü reklam izlemek her zaman isteğe bağlıdır.</li>
 </ul>
 
-<h3>6. İzinler</h3>
+<h3>8. İzinler</h3>
 <ul>
-  <li><strong>İnternet / ağ durumu</strong>: reklamları ve izin formunu yüklemek için gerekir.</li>
+  <li><strong>İnternet / ağ durumu</strong>: reklamları, izin formunu ve sıralamayı yüklemek için gerekir.</li>
   <li><strong>Titreşim</strong>: oyun sırasında dokunsal geri bildirim için kullanılır; Oyun ayarlarından kapatılabilir.</li>
 </ul>
 <p>Oyun kameranıza, mikrofonunuza, rehberinize, dosyalarınıza ya da kesin konumunuza erişim istemez.</p>
 
-<h3>7. Çocuklar</h3>
+<h3>9. Çocuklar</h3>
 <p>Oyun 13 yaş ve üzeri genel kitle için tasarlanmıştır; 13 yaşından küçük çocuklara yönelik değildir. 13 yaşından küçük çocuklardan bilerek kişisel bilgi toplamayız. Bir çocuğun Oyun aracılığıyla kişisel bilgi verdiğini düşünüyorsanız bizimle iletişime geçin; silinmesine yardımcı oluruz.</p>
 
-<h3>8. Veri güvenliği ve saklama</h3>
-<p>Oyun ilerlemesi cihazınızda kalır. Google'ın reklam için topladığı veriler Google'ın saklama politikalarına göre tutulur. Kişisel bilgileri satmayız.</p>
+<h3>10. Veri güvenliği ve saklama</h3>
+<p>Oyun ilerlemesi cihazınızda kalır. Sıralama kayıtları şifreli bağlantıyla (HTTPS) gönderilir. Google'ın reklam için topladığı veriler Google'ın saklama politikalarına göre tutulur. Kişisel bilgileri satmayız.</p>
 
-<h3>9. Haklarınız</h3>
-<p>Yaşadığınız yere göre (ör. 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK), GDPR ya da UK GDPR kapsamında) kişisel verilerinize erişme, düzeltme, silme ya da işlenmesine itiraz etme haklarınız olabilir. Sunucularımızda sizinle ilgili kişisel veri tutmadığımız için taleplerin çoğu Google'daki verilerle ilgilidir; bunları <a href="https://myadcenter.google.com">Reklam Merkezim</a> üzerinden yönetebilirsiniz. Her türlü sorunuz için bizimle de iletişime geçebilirsiniz.</p>
+<h3>11. Haklarınız</h3>
+<p>Yaşadığınız yere göre (ör. 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK), GDPR ya da UK GDPR kapsamında) kişisel verilerinize erişme, düzeltme, silme ya da işlenmesine itiraz etme haklarınız olabilir. Sıralama kaydınız (takma ad, skor, ülke) dışında sizinle ilgili kişisel veri tutmayız; taleplerin çoğu Google'daki verilerle ilgilidir; bunları <a href="https://myadcenter.google.com">Reklam Merkezim</a> üzerinden yönetebilirsiniz. Her türlü sorunuz için bizimle de iletişime geçebilirsiniz.</p>
 
-<h3>10. Bu politikadaki değişiklikler</h3>
-<p>Bu politikayı, örneğin uygulama içi satın alma ya da analitik gibi yeni özellikler eklendiğinde güncelleyebiliriz. Yeni sürüm, yeni yürürlük tarihiyle bu sayfada yayımlanır.</p>
+<h3>12. Bu politikadaki değişiklikler</h3>
+<p>Bu politikayı, örneğin analitik gibi yeni özellikler eklendiğinde güncelleyebiliriz. Yeni sürüm, yeni yürürlük tarihiyle bu sayfada yayımlanır.</p>
 
-<h3>11. İletişim</h3>
+<h3>13. İletişim</h3>
 <p>Bu Gizlilik Politikası hakkında sorularınız için: <a href="mailto:wektorwektor17@gmail.com">wektorwektor17@gmail.com</a></p>
 </section>
 
